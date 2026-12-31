@@ -1,5 +1,7 @@
 # adaptive-onboarding
 
+Archived December 2026. No longer maintained.
+
 [![CI Status](https://github.com/adaptive-interfaces/adaptive-onboarding/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/adaptive-interfaces/adaptive-onboarding/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Check Links](https://github.com/adaptive-interfaces/adaptive-onboarding/actions/workflows/links.yml/badge.svg?branch=main)](https://github.com/adaptive-interfaces/adaptive-onboarding/actions/workflows/links.yml)
@@ -153,11 +155,14 @@ From the repo root, start a Claude Code session:
 claude
 ```
 
-Select your authorization (e.g. Option 1) and it will open a browser to authenticate against your pro account.
-After auth is successful, follow the terminal prompts, e.g. "Login successful. Press Enter to continue…".
+Select your authorization (e.g. Option 1) and it will open a browser
+to authenticate against your pro account.
+After auth is successful, follow the terminal prompts,
+e.g. "Login successful. Press Enter to continue…".
 Accept the notice (hit Enter).
 When asked " Use Claude Code's terminal setup?" chose your option (e.g., 1 or Enter to confirm).
-When asked "Is this a project you created or one you trust?", chose your option (e.g., 1 or Enter to confirm).
+When asked "Is this a project you created or one you trust?",
+chose your option (e.g., 1 or Enter to confirm).
 
 Then in the session, paste the commands provided below, e.g. something like this:
 

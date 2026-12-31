@@ -182,7 +182,8 @@ Regenerate `ao-context.toml` when:
 - codebase structure is reorganized
 - agent output stops matching team norms
 
-See [.github/workflows/refresh-context.yml](.github/workflows/refresh-context.yml) for the scheduled refresh workflow.
+See [.github/workflows/refresh-context.yml](.github/workflows/refresh-context.yml)
+for the scheduled refresh workflow.
 
 Small changes (new norm, ownership update): auto-commit.
 Large changes (alignment stance, definition of done, major restructure):
